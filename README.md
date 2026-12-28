@@ -1,3 +1,5 @@
+<a href="https://nikhilkulkarni1755.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/nikhilkulkarni1755/nikhilkulkarni1755/main/spaceship.png"><img src="https://raw.githubusercontent.com/nikhilkulkarni1755/nikhilkulkarni1755/main/spaceship.svg" alt="Pixel art of a freighter burning its engines past a ringed planet" width="100%"></picture></a>
+
 # NeetCode Solutions — @nikhilkulkarni1755
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
